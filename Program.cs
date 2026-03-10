@@ -1,9 +1,6 @@
-﻿
-using System;
-using kelompok_pbo;
+﻿using kelompok_pbo;
 
-
-mobil_sedan mobil1 = new Mobil_sedan();
+Mobil_sedan mobil1 = new Mobil_sedan("Honda", "Hitam", 2020);
 Console.WriteLine("=== Info Awal ===");
 mobil1.TampilkanInfo();
 

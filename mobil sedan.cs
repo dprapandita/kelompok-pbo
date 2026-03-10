@@ -15,7 +15,7 @@ namespace kelompok_pbo
         /// <summary>
         /// Constructor untuk inisialisasi properti mobil dengan nilai default
         /// </summary>
-        public Mobil_sedan(string merk = "Tidak diketahui", string warna = "Putih", int tahun = 2024)
+        public Mobil_sedan(string merk, string warna, int tahun)
         {
             this.merk = merk;
             this.warna = warna;
